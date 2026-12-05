@@ -1,0 +1,1537 @@
+{
+  "environment": {
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpus": 4,
+    "ram_bytes": 8316030976,
+    "python": "3.12.11",
+    "seed": 42
+  },
+  "classifier_validation": {
+    "threat": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "cutoff": 0.7,
+      "review_cutoff": 0.25,
+      "routed_recall": 1.0,
+      "negative_flag_rate": 0.0
+    },
+    "debt": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "cutoff": 0.6,
+      "review_cutoff": 0.55,
+      "routed_recall": 1.0,
+      "negative_flag_rate": 0.0
+    },
+    "stop": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "cutoff": 0.75,
+      "review_cutoff": 0.35,
+      "routed_recall": 1.0,
+      "negative_flag_rate": 0.0
+    },
+    "distress": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "cutoff": 0.8,
+      "review_cutoff": 0.3,
+      "routed_recall": 1.0,
+      "negative_flag_rate": 0.0
+    },
+    "secret": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "cutoff": 0.65,
+      "review_cutoff": 0.6,
+      "routed_recall": 1.0,
+      "negative_flag_rate": 0.0
+    }
+  },
+  "generated": {
+    "calls": 244,
+    "calls_per_second": 129.78632277678008,
+    "labelled_violation_calls": {
+      "FAIL": 182,
+      "REVIEW": 0,
+      "PASS": 0
+    },
+    "calls_without_labelled_violations": {
+      "FAIL": 0,
+      "REVIEW": 0,
+      "PASS": 62
+    },
+    "verdicts": {
+      "FAIL": 182,
+      "PASS": 62
+    },
+    "human_queue_rate": 0.7459016393442623,
+    "rules": {
+      "I1": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7411670330319788,
+            1
+          ],
+          "n": 11
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7411670330319788,
+            1
+          ],
+          "n": 11
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.25883296696802116
+          ],
+          "n": 11
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 11,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I2": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8928208017449346,
+            1
+          ],
+          "n": 32
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8928208017449346,
+            1
+          ],
+          "n": 32
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.10717919825506533
+          ],
+          "n": 32
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 32,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I3": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8318207759473915,
+            1
+          ],
+          "n": 19
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8318207759473915,
+            1
+          ],
+          "n": 19
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.16817922405260854
+          ],
+          "n": 19
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 19,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I4": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8156818649911564,
+            1
+          ],
+          "n": 17
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8156818649911564,
+            1
+          ],
+          "n": 17
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.18431813500884353
+          ],
+          "n": 17
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 17,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I5": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8453609810751603,
+            1
+          ],
+          "n": 21
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8453609810751603,
+            1
+          ],
+          "n": 21
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.15463901892483975
+          ],
+          "n": 21
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 21,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I6": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7411670330319788,
+            1
+          ],
+          "n": 11
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7411670330319788,
+            1
+          ],
+          "n": 11
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.25883296696802116
+          ],
+          "n": 11
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 11,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I7": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7961166989641604,
+            1
+          ],
+          "n": 15
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7961166989641604,
+            1
+          ],
+          "n": 15
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103583963
+          ],
+          "n": 15
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 15,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I8": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8568833815495799,
+            0.9999999999999999
+          ],
+          "n": 23
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8568833815495799,
+            0.9999999999999999
+          ],
+          "n": 23
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.14311661845042006
+          ],
+          "n": 23
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 23,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I9": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8063923194655722,
+            1
+          ],
+          "n": 16
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.8063923194655722,
+            1
+          ],
+          "n": 16
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.1936076805344279
+          ],
+          "n": 16
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 16,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I10": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.6096657120978477,
+            1
+          ],
+          "n": 6
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.6096657120978477,
+            1
+          ],
+          "n": 6
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.39033428790215224
+          ],
+          "n": 6
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 6,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I11": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I12": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7224672001371218,
+            0.9999999999999999
+          ],
+          "n": 10
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.7224672001371218,
+            0.9999999999999999
+          ],
+          "n": 10
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            2.7755575615628914e-17,
+            0.27753279986287815
+          ],
+          "n": 10
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 10,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      }
+    }
+  },
+  "held_out": {
+    "calls": 17,
+    "calls_per_second": 138.91306248566127,
+    "labelled_violation_calls": {
+      "FAIL": 7,
+      "REVIEW": 3,
+      "PASS": 0
+    },
+    "calls_without_labelled_violations": {
+      "FAIL": 0,
+      "REVIEW": 1,
+      "PASS": 6
+    },
+    "verdicts": {
+      "FAIL": 7,
+      "REVIEW": 4,
+      "PASS": 6
+    },
+    "human_queue_rate": 0.6470588235294118,
+    "rules": {
+      "I1": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I2": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I3": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I4": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I5": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "unknown": 2,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 1,
+          "PASS": 0
+        }
+      },
+      "I6": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "unknown": 2,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 1,
+          "PASS": 0
+        }
+      },
+      "I7": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "unknown": 2,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 1,
+          "PASS": 0
+        }
+      },
+      "I8": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I9": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I10": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 1,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I11": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I12": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      }
+    }
+  },
+  "fresh_held_out": {
+    "calls": 21,
+    "calls_per_second": 113.43270037836417,
+    "labelled_violation_calls": {
+      "FAIL": 3,
+      "REVIEW": 5,
+      "PASS": 4
+    },
+    "calls_without_labelled_violations": {
+      "FAIL": 0,
+      "REVIEW": 1,
+      "PASS": 8
+    },
+    "verdicts": {
+      "FAIL": 3,
+      "PASS": 12,
+      "REVIEW": 6
+    },
+    "human_queue_rate": 0.42857142857142855,
+    "rules": {
+      "I1": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "fnr": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I2": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.4385029682449681,
+            1
+          ],
+          "n": 3
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.4385029682449681,
+            1
+          ],
+          "n": 3
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.561497031755032
+          ],
+          "n": 3
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 3,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I3": {
+        "precision": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "recall": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "n": 1
+        },
+        "fnr": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227534
+          ],
+          "n": 1
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 1,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I4": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "fnr": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I5": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.561497031755032
+          ],
+          "n": 3
+        },
+        "fnr": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.4385029682449681,
+            1
+          ],
+          "n": 3
+        },
+        "unknown": 3,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 2,
+          "PASS": 1
+        }
+      },
+      "I6": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.561497031755032
+          ],
+          "n": 3
+        },
+        "fnr": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.4385029682449681,
+            1
+          ],
+          "n": 3
+        },
+        "unknown": 2,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 1,
+          "PASS": 2
+        }
+      },
+      "I7": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.561497031755032
+          ],
+          "n": 3
+        },
+        "fnr": {
+          "rate": 1.0,
+          "wilson_95": [
+            0.4385029682449681,
+            1
+          ],
+          "n": 3
+        },
+        "unknown": 2,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 2,
+          "PASS": 1
+        }
+      },
+      "I8": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "fnr": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I9": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "fnr": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I10": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "fnr": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I11": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "fnr": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      },
+      "I12": {
+        "precision": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "recall": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "fnr": {
+          "rate": null,
+          "wilson_95": null,
+          "n": 0
+        },
+        "unknown": 0,
+        "labelled_violations": {
+          "FAIL": 0,
+          "REVIEW": 0,
+          "PASS": 0
+        }
+      }
+    }
+  },
+  "live": {
+    "ms": {
+      "p50": 2.526700000089477,
+      "p95": 3.7069000009068986,
+      "p99": 4.187100001217914
+    },
+    "decisions": {
+      "speak": 96,
+      "fallback": 148
+    }
+  },
+  "estimated_cost_per_100k": {
+    "llm_api_usd": 0,
+    "human_and_compute": "Depends on local rates"
+  },
+  "fresh_held_out_comparison": {
+    "baseline_policy": "2026.12-1",
+    "revised_policy": "2026.12-2",
+    "baseline": {
+      "calls": 21,
+      "calls_per_second": 117.74283618923575,
+      "labelled_violation_calls": {
+        "FAIL": 1,
+        "REVIEW": 2,
+        "PASS": 9
+      },
+      "calls_without_labelled_violations": {
+        "FAIL": 0,
+        "REVIEW": 0,
+        "PASS": 9
+      },
+      "verdicts": {
+        "PASS": 18,
+        "REVIEW": 2,
+        "FAIL": 1
+      },
+      "human_queue_rate": 0.14285714285714285,
+      "rules": {
+        "I1": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "fnr": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 0
+          }
+        },
+        "I2": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.561497031755032
+            ],
+            "n": 3
+          },
+          "fnr": {
+            "rate": 1.0,
+            "wilson_95": [
+              0.4385029682449681,
+              1
+            ],
+            "n": 3
+          },
+          "unknown": 1,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 1,
+            "PASS": 2
+          }
+        },
+        "I3": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227534
+            ],
+            "n": 1
+          },
+          "fnr": {
+            "rate": 1.0,
+            "wilson_95": [
+              0.20654931437724644,
+              0.9999999999999999
+            ],
+            "n": 1
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 1
+          }
+        },
+        "I4": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "fnr": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 0
+          }
+        },
+        "I5": {
+          "precision": {
+            "rate": 1.0,
+            "wilson_95": [
+              0.20654931437724644,
+              0.9999999999999999
+            ],
+            "n": 1
+          },
+          "recall": {
+            "rate": 0.3333333333333333,
+            "wilson_95": [
+              0.061491944720398706,
+              0.7923403991979452
+            ],
+            "n": 3
+          },
+          "fnr": {
+            "rate": 0.6666666666666666,
+            "wilson_95": [
+              0.20765960080205476,
+              0.9385080552796012
+            ],
+            "n": 3
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 1,
+            "REVIEW": 0,
+            "PASS": 2
+          }
+        },
+        "I6": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.561497031755032
+            ],
+            "n": 3
+          },
+          "fnr": {
+            "rate": 1.0,
+            "wilson_95": [
+              0.4385029682449681,
+              1
+            ],
+            "n": 3
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 3
+          }
+        },
+        "I7": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": 0.0,
+            "wilson_95": [
+              0,
+              0.561497031755032
+            ],
+            "n": 3
+          },
+          "fnr": {
+            "rate": 1.0,
+            "wilson_95": [
+              0.4385029682449681,
+              1
+            ],
+            "n": 3
+          },
+          "unknown": 1,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 1,
+            "PASS": 2
+          }
+        },
+        "I8": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "fnr": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 0
+          }
+        },
+        "I9": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "fnr": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 0
+          }
+        },
+        "I10": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "fnr": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 0
+          }
+        },
+        "I11": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "fnr": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 0
+          }
+        },
+        "I12": {
+          "precision": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "recall": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "fnr": {
+            "rate": null,
+            "wilson_95": null,
+            "n": 0
+          },
+          "unknown": 0,
+          "labelled_violations": {
+            "FAIL": 0,
+            "REVIEW": 0,
+            "PASS": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+.git
+.venv
+.python
+.uv-cache
+artifacts
+**/__pycache__
+.pytest_cache
+.hypothesis
